@@ -57,7 +57,6 @@ This is the list of everything the mod changes back to how it was at that time.
 
 ## Scout
 
-- **Pistol** — reload takes 1.36 s.
 - **Force-A-Nature** — shows the -60% clip size text from before Sept 4 2012 (still a 2-shot clip).
 - **Shortstop** — no increased knockback taken, no airblast vulnerability, no alt-fire shove [Gun Mettle, July 2015].
 - **Soda Popper**
@@ -72,10 +71,10 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Crit-a-Cola** — +25% move speed and you take mini-crits while active; attacking doesn't mark you for death [Jungle Inferno, Oct 2017].
 - **Mad Milk** — extinguishing teammates doesn't reduce its recharge [Tough Break].
 - Jarate, Mad Milk and the Flying Guillotine hit enemies right away (no grace period passing through teammates).
-- **Winger** — no jump height bonus [July 2013]; reload takes 1.25 s.
+- **Winger** — no jump height bonus [July 2013].
 - **Pretty Boy's Pocket Pistol** [Gun Mettle]
   - +15 max health and no falling damage while equipped.
-  - 25% slower firing, +50% fire damage vulnerability, reload takes 1.25 s.
+  - 25% slower firing, +50% fire damage vulnerability.
 - **Flying Guillotine** — always crits stunned targets, mini-crits after 1 s of flight, crits don't reduce its recharge [Jungle Inferno].
 - **Sandman** [Jungle Inferno]
   - Ball stuns on any hit; a moonshot (maximum distance) is a full stun.
@@ -95,6 +94,11 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Cow Mangler 5000**
   - 5 shots per clip, -10% damage, 5% slower reload.
   - Can't be crit boosted (no "crits become mini-crits").
+- **Righteous Bison** [Meet Your Match]
+  - 16 damage per hit.
+  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too). Servers can turn this off with `tf_energy_ring_old_damage_mechanics 0`.
+  - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+  - Shots light a friendly Sniper's Huntsman arrow.
 - **Liberty Launcher** — full damage, -25% clip size (3 rockets), +40% projectile speed; no reduced blast-jump damage.
 - **Black Box** — +15 health for each enemy hit by a rocket (no overheal) [Gun Mettle].
 - **Beggar's Bazooka**
@@ -143,7 +147,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - Detonations don't mini-crit burning targets.
 - **Axtinguisher / Postal Pummeler / Festive Axtinguisher** — always crits burning players, -50% damage vs non-burning players, no random crits [Jungle Inferno].
 - **Third Degree** — kills make normal ragdolls (no ash) [Sept 4 2012].
-- **Powerjack** — +75 health on kill, +20% damage taken from melee while active [Gun Mettle].
+- **Powerjack** — +75 health on kill (it can overheal you, up to your normal overheal limit), +20% damage taken from melee while active [Gun Mettle].
 - **Sharpened Volcano Fragment** — description fixed ("increasing their portability").
 
 ## Demoman
@@ -152,6 +156,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - Explosion radius 159 units.
   - Old damage spread.
   - Blast jumps use the full radius.
+  - Direct-hit grenades don't get automatic full damage; damage depends on how close the blast is to the target's feet or center, as before Dec 22 2014.
 - **Loch-n-Load**
   - +20% damage, -60% clip size, +25% self damage.
   - Normal explosion radius; grenades tumble.
@@ -169,6 +174,8 @@ This is the list of everything the mod changes back to how it was at that time.
   - On kill: heals you up to 100% of your max health (no overheal).
   - Can't be put away until it gets a kill, with no damage taken when you do.
   - Normal melee range (not a sword).
+  - Random critical hits.
+  - Alt-fire doesn't taunt.
 - **Scotsman's Skullcutter** — -15% move speed whenever equipped (not only while active).
 - **Persian Persuader** — ammo pickups give health instead; normal ammo capacity; faster charge recharge.
 - **Claidheamh Mòr** — -15 max health; no charge refill on kill, no extra damage taken while active.
@@ -197,12 +204,13 @@ This is the list of everything the mod changes back to how it was at that time.
 
 - **Wrench and buildings** [Gun Mettle]
   - Wrench hits speed up construction as in 2012.
+  - Redeployed buildings build twice as fast (all buildings), as in 2012.
   - Repairs use 2012 rates.
   - Carrying a building slows you by 25%.
   - Switching to a different melee weapon destroys your buildings.
   - Teleporters cost 125 metal.
   - No double upgrades during setup.
-- **Gunslinger** — mini-sentries build in 2.5 s at full health; they can't be repaired or sped up by wrench hits, and their gibs give metal.
+- **Gunslinger** — mini-sentries build in 2.625 s at full health; they can't be repaired or sped up by wrench hits, and their gibs give metal.
 - **Wrangler** — the shield doesn't slow repairs or ammo; wrangled sentries fire perfectly accurately [July 2013]; sentries come back on 1 s after you stop wrangling.
 - **Sentry Gun**
   - Minigun damage resistance is 20% at level 2 and 33% at level 3 [Gun Mettle].
@@ -211,10 +219,14 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Pomson 6000**
   - The beam passes through enemies and deals 16 damage per tick.
   - Drains Über and cloak at any distance.
+  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too). Servers can turn this off with `tf_energy_ring_old_damage_mechanics 0`.
+  - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
+  - Shots light a friendly Sniper's Huntsman arrow.
 - **Short Circuit**
   - Fires a short-range electrical field: 5 damage per hit, 35 metal per shot.
   - The field destroys enemy projectiles in front of you *(approximate reach)*.
   - No alt-fire orb.
+  - No continuous spark stream while holding fire.
 - **Jag** — +30% construction speed, -25% damage; normal swing speed, repair rate and damage vs buildings.
 - **Eureka Effect** — Alt-Fire teleports you to spawn and resupplies you; can't pick up buildings; normal construction speed, metal pickups and teleporter cost.
 
@@ -230,7 +242,7 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Overdose** — -10% damage; up to +10% move speed at full Übercharge [Meet Your Match].
 - **Quick-Fix** — +25% Übercharge rate, can't overheal; can capture points while Über'd.
 - **Vita-Saw** — keeps up to 20% Übercharge when you die (no organs), -10 max health.
-- **Amputator** — Bonesaw damage, no health regen; the healing taunt doesn't build Übercharge.
+- **Amputator** — Bonesaw damage, no health regen; the healing taunt doesn't build Übercharge; alt-fire doesn't start the taunt (taunt key only) [Tough Break, Dec 17 2015].
 - **Solemn Vow** — normal firing speed.
 
 ## Sniper
@@ -279,9 +291,10 @@ This is the list of everything the mod changes back to how it was at that time.
 ## Visuals and models
 
 - 2012 first-person weapon models and class arms for stock, Upgradeable, Festive and Botkiller weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
-- The Lugermorph and Iron Curtain (including the reissues) use their 2012 models.
+- The Lugermorph, Iron Curtain (including the reissues), Pretty Boy's Pocket Pistol and the Winger use their 2012 models.
 - 2012 third-person models for the stock Shotgun, Pistol and PDAs.
 - 2012 main menu characters, loading tips and HUD.
+- The death cam shows the killer's health as the health cross only, without the number.
 
 ## Maps
 

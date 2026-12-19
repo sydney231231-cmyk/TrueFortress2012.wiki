@@ -96,7 +96,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - Can't be crit boosted (no "crits become mini-crits").
 - **Righteous Bison** [Meet Your Match]
   - 16 damage per hit.
-  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too). Servers can turn this off with `tf_energy_ring_old_damage_mechanics 0`.
+  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
   - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
   - Shots light a friendly Sniper's Huntsman arrow.
 - **Liberty Launcher** — full damage, -25% clip size (3 rockets), +40% projectile speed; no reduced blast-jump damage.

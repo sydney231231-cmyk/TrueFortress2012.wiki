@@ -29,6 +29,7 @@ This is the list of everything the mod changes back to how it was at that time.
 - Spies can't re-disguise instantly (no 0.5 s quick disguise); the reload key in the disguise menu no longer switches teams.
 - Medics don't regenerate faster after healing hurt teammates [Tough Break, Dec 2015].
 - Falling damage plays no scream.
+- Huntsman, Gunslinger and Ubersaw taunt kills make no stun sound.
 - The "whoosh" sound while blast jumping stays (it was added June 27 2012, before the cutoff).
 - Rocket Jumper and Sticky Jumper self-blasts still play the hurt sound and show the red damage indicator, even though they deal no damage.
 - Taunt items (High Five!, Director's Vision, Schadenfreude, Meet the Medic) go in the action slot and are used with the action key [Love & War, June 2014].
@@ -93,10 +94,10 @@ This is the list of everything the mod changes back to how it was at that time.
 
 - **Cow Mangler 5000**
   - 5 shots per clip, -10% damage, 5% slower reload.
-  - Can't be crit boosted (no "crits become mini-crits").
+  - Can't deal critical hits at all: Kritzkrieg, other crit boosts and end-of-round crits give it no crits, and they don't turn into mini-crits either (no "crits become mini-crits").
 - **Righteous Bison** [Meet Your Match]
   - 16 damage per hit.
-  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too).
+  - Old damage over distance: 125% at point blank, 100% at 256 units, 75% from 400 units on (critical hits too). Servers can turn this off with `tf_energy_ring_old_damage_mechanics 0`.
   - Sonic damage, so bullet resistance (for example the Vaccinator's) doesn't reduce it.
   - Shots light a friendly Sniper's Huntsman arrow.
 - **Liberty Launcher** — full damage, -25% clip size (3 rockets), +40% projectile speed; no reduced blast-jump damage.
@@ -134,7 +135,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - Normal airblast cost.
 - **Phlogistinator**
   - -10% damage; 225 damage fills Mmmph.
-  - The Mmmph taunt heals you to full over about 2.6 s and gives 75% damage resistance for 3 s (no invulnerability).
+  - The Mmmph taunt instantly refills your health to full (no overheal) and gives 75% damage resistance for 3 s (no invulnerability).
 - **Manmelter**
   - 20% slower firing (hidden).
   - Description says the projectile can't be deflected.
@@ -167,6 +168,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - Impact damage only near the end of a charge: 50 + 10 per head (max 5 heads).
   - Charging doesn't remove debuffs [Tough Break].
 - **Splendid Screen** — impact damage at any point of the charge, +15% explosive resistance, normal recharge rate.
+- **Stickybomb Launchers** — stickybombs can be detonated while taunting [Sept 2014].
 - **Sticky Jumper** — up to 8 stickybombs out.
 - **Scottish Resistance** — 2012 range for detonating bombs under your feet.
 - **Swords** — no slower switch speed. Eyelander heads give +8% speed and +15 health each (max 4).
@@ -181,12 +183,13 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Claidheamh Mòr** — -15 max health; no charge refill on kill, no extra damage taken while active.
 - **Ullapool Caber**
   - Explosion deals 100 base damage with full close-range ramp-up.
+  - The explosion is explosive damage, not melee damage, and ignores damage and radius attributes, as in the August 2012 game files.
   - 35 melee damage; normal swing speed and switch speed [Tough Break].
 
 ## Heavy
 
 - **Minigun** — full damage and accuracy from the first second of firing [Love & War, June 2014]; the firing sound keeps its normal pitch.
-- **Natascha** — slows targets by a flat 40% at any range; no damage resistance while spun up.
+- **Natascha** — slows targets by 60% up close, easing to 40% at 1500 units (no falloff to zero); no damage resistance while spun up.
 - **Brass Beast** — +20% damage, 50% slower spin-up, -60% move speed while deployed; no damage resistance while spun up.
 - **Tomislav** — +10% faster spin-up; no accuracy bonus.
 - **Huo-Long Heater** [Meet Your Match]
@@ -227,6 +230,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - The field destroys enemy projectiles in front of you *(approximate reach)*.
   - No alt-fire orb.
   - No continuous spark stream while holding fire.
+  - A lightning arc shoots from the arm to every projectile or enemy the field hits.
 - **Jag** — +30% construction speed, -25% damage; normal swing speed, repair rate and damage vs buildings.
 - **Eureka Effect** — Alt-Fire teleports you to spawn and resupplies you; can't pick up buildings; normal construction speed, metal pickups and teleporter cost.
 
@@ -239,9 +243,12 @@ This is the list of everything the mod changes back to how it was at that time.
   - Crossbow heals don't build Übercharge.
   - Doesn't reload while holstered.
   - About 1.4 s per shot.
-- **Overdose** — -10% damage; up to +10% move speed at full Übercharge [Meet Your Match].
-- **Quick-Fix** — +25% Übercharge rate, can't overheal; can capture points while Über'd.
-- **Vita-Saw** — keeps up to 20% Übercharge when you die (no organs), -10 max health.
+- **Overdose** — -10% damage; up to +10% move speed at full Übercharge [Meet Your Match]. The description says +10% again.
+- **Quick-Fix**
+  - +25% Übercharge rate, can't overheal; can capture points while Über'd.
+  - Mirrors only Soldier and Demoman blast jumps; no Detonator / Scorch Shot jumps [July 24 2013].
+  - Healing a charging Demoman raises your max speed, but you aren't pulled along at full charge speed [Feb 7 2014].
+- **Vita-Saw** — keeps up to 20% Übercharge when you die (no organs, no Organs meter), -10 max health.
 - **Amputator** — Bonesaw damage, no health regen; the healing taunt doesn't build Übercharge; alt-fire doesn't start the taunt (taunt key only) [Tough Break, Dec 17 2015].
 - **Solemn Vow** — normal firing speed.
 
@@ -276,7 +283,8 @@ This is the list of everything the mod changes back to how it was at that time.
 - **Enforcer** — +20% damage while **undisguised**; doesn't pierce resistances.
 - **Big Earner** — +30% cloak on kill, -25 max health; no speed boost on kill.
 - **Diamondback** — sapper kills give crits (not backstab kills) [Dec 2013].
-- **Spy-cicle** — becomes fireproof for 2 s when hit by fire; no afterburn immunity; silent killer.
+- **Spy-cicle** — becomes fireproof for 2 s when hit by fire (no Über screen overlay); no afterburn immunity; silent killer.
+- **Sapper / Red-Tape Recorder** — breaks into 3 gibs when destroyed. Removed from a Dispenser, each gib gives 3 metal; otherwise they can't be picked up [Mar 12 2013].
 - Debuffs no longer wear off faster while cloaked [Gun Mettle].
 
 ## Items and cosmetics
@@ -290,7 +298,7 @@ This is the list of everything the mod changes back to how it was at that time.
 
 ## Visuals and models
 
-- 2012 first-person weapon models and class arms for stock, Upgradeable, Festive and Botkiller weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
+- 2012 first-person weapon models and class arms for stock, Festive weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
 - The Lugermorph, Iron Curtain (including the reissues), Pretty Boy's Pocket Pistol and the Winger use their 2012 models.
 - 2012 third-person models for the stock Shotgun, Pistol and PDAs.
 - 2012 main menu characters, loading tips and HUD.

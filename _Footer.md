@@ -16,7 +16,7 @@ This is a playtest build, so expect rough edges. Please report bugs in [Issues](
 - Windows, Linux or Steam Deck
 - what happened, and how to make it happen again (screenshots, console output or a demo help a lot)
 
-## ❤️ Credits
+## Credits
 - **KRADMAS**, for letting us use their HUD
 - Everyone who has playtested and reported bugs
 

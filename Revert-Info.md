@@ -28,12 +28,15 @@ This is the list of everything the mod changes back to how it was at that time.
 - Spy runs at **300** speed again; no damage reduction while cloaked.
 - Spies can't re-disguise instantly (no 0.5 s quick disguise); the reload key in the disguise menu no longer switches teams.
 - Medics don't regenerate faster after healing hurt teammates [Tough Break, Dec 2015].
+- No voice lines when your team loses a control point.
+- Taunt sliding works again (`tf_allow_sliding_taunt 1` by default).
 - Falling damage plays no scream.
 - Huntsman, Gunslinger and Ubersaw taunt kills make no stun sound.
 - The "whoosh" sound while blast jumping stays (it was added June 27 2012, before the cutoff).
 - Rocket Jumper and Sticky Jumper self-blasts still play the hurt sound and show the red damage indicator, even though they deal no damage.
 - Taunt items (High Five!, Director's Vision, Schadenfreude, Meet the Medic) go in the action slot and are used with the action key [Love & War, June 2014].
 - The taunt camera zooms back into first person at the old, slower speed.
+- Damage pushes players during the pre-round freeze again (rockets, stickies, airblast); walking stays blocked [Meet Your Match, July 2016].
 - **Item set bonuses are back** [removed July 10 2013]:
   - Special Delivery: +25 max health
   - Tank Buster: -20% damage from sentries
@@ -53,6 +56,8 @@ This is the list of everything the mod changes back to how it was at that time.
   - If you put the Gunslinger away (PDA or picking up a building) while the third punch is swinging, the crit is saved for your next Gunslinger punch [fixed Oct 20 2017]. The saved crit is lost when you die.
 - **Rocket Jumper + Kamikaze**
   - A Soldier with the Rocket Jumper equipped survives his own Equalizer / Escape Plan Kamikaze taunt [added Sep 15 2011, fixed Dec 20 2013]. The explosion still kills enemies normally.
+- **Stacked buildings (stuck teleporters, "stuck fly")**
+  - Buildings can be placed right above or below another building on stairs and slopes, like in 2012 (a later update added a check that blocked this). A teleporter entrance built over its exit can trap teleporting teammates inside the entrance, and getting stuck between a stacked entrance and exit while the building is picked up and you take knockback can launch you (the Engineer "stuck fly"). Buildings still can't overlap each other.
 
 ---
 
@@ -232,6 +237,7 @@ This is the list of everything the mod changes back to how it was at that time.
   - No continuous spark stream while holding fire.
   - A lightning arc shoots from the arm to every projectile or enemy the field hits.
 - **Jag** — +30% construction speed, -25% damage; normal swing speed, repair rate and damage vs buildings.
+- **Teleporters** — players don't get a glow outline after teleporting [July 2023]; no teleporter bread.
 - **Eureka Effect** — Alt-Fire teleports you to spawn and resupplies you; can't pick up buildings; normal construction speed, metal pickups and teleporter cost.
 
 ## Medic
@@ -293,18 +299,16 @@ This is the list of everything the mod changes back to how it was at that time.
 - Only the Unusual effects, qualities and Strange parts that existed in 2012.
 - Strange weapons are limited to those obtainable by August 2012: the Strange weapons from crates #19–#46, the 2011 Festives and the Spirit of Giving. Botkillers are hidden.
 - **HazMat Headcase** — Pyro only. **Salty Dog** — Soldier only, one style. **The Hat With No Name** — Soldier only.
+- **The All-Father** — Soldier and Heavy only, Classic style only (no Thunderstruck style).
 - No Killstreaks, Australium, War Paints, Festivizers, spells, Collector's or Decorated items.
 - The in-game store and crafting are display-only.
+- **Sticky Jumper / Rocket Jumper** — the description says "Wearer cannot carry the intelligence briefcase" (no "or PASS Time JACK"; PASS Time came out in 2017).
 
 ## Visuals and models
 
-- 2012 first-person weapon models and class arms for stock, Festive weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
+- 2012 first-person weapon models and class arms for stock, Upgradeable, Festive and Botkiller weapons, Natascha, the Red-Tape Recorder, Flying Guillotine, Ambassador and Enforcer.
 - The Lugermorph, Iron Curtain (including the reissues), Pretty Boy's Pocket Pistol and the Winger use their 2012 models.
+- The Ambassador, Big Kill, L'Etranger, Enforcer and Diamondback use the old (pre-Love & War) Spy revolver reload animation.
 - 2012 third-person models for the stock Shotgun, Pistol and PDAs.
 - 2012 main menu characters, loading tips and HUD.
 - The death cam shows the killer's health as the health cross only, without the number.
-
-## Maps
-
-- Only the 56 official maps released before August 15 2012 can be played; newer official maps are blocked. Community maps work.
-- The maps are the **2012 versions** of those maps, not today's updated ones.
